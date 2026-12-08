@@ -79,5 +79,85 @@ window.PRODUTOS = [
   "categoria": "Limpeza",
   "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-825ad-msskvnu87tad01",
   "link": "https://s.shopee.com.br/6AnBoFZ0M4"
+ },
+ {
+  "num": 11,
+  "titulo": "Pastilha Limpa Máquina de Lavar",
+  "preco": "R$ 15,00",
+  "categoria": "Limpeza",
+  "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-7rdwt-mcjqjjrew9uu86",
+  "link": "https://s.shopee.com.br/70MK2Q4UqF"
+ },
+ {
+  "num": 12,
+  "titulo": "Percarbonato de Sódio Tira-Manchas",
+  "preco": "R$ 14,90",
+  "categoria": "Limpeza",
+  "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-824j0-medc35ydcm4m9c",
+  "link": "https://s.shopee.com.br/9KkEoi00vb"
+ },
+ {
+  "num": 13,
+  "titulo": "Suporte de Shampoo sem Furar",
+  "preco": "R$ 14,27",
+  "categoria": "Organização",
+  "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820lv-mrxudl0bhlvoe7",
+  "link": "https://s.shopee.com.br/5qAMer7ayn"
+ },
+ {
+  "num": 14,
+  "titulo": "Porta-Frios Duplo para Geladeira",
+  "preco": "R$ 17,53",
+  "categoria": "Organização",
+  "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820l9-ml6ctmoc7ojo37",
+  "link": "https://s.shopee.com.br/LpQ6Al8B0"
+ },
+ {
+  "num": 15,
+  "titulo": "Escova Removedora de Pelos",
+  "preco": "R$ 13,99",
+  "categoria": "Limpeza",
+  "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-8262l-mlpeajfmw5xk68",
+  "link": "https://s.shopee.com.br/60TmqaURIS"
+ },
+ {
+  "num": 16,
+  "titulo": "Porta-Temperos Giratório 9 Potes",
+  "preco": "R$ 34,49",
+  "categoria": "Cozinha",
+  "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820lz-mudw8wp8b6yqe8",
+  "link": "https://s.shopee.com.br/40iiSugNrc"
+ },
+ {
+  "num": 17,
+  "titulo": "Rodinho de Pia Mini Mop",
+  "preco": "R$ 17,89",
+  "categoria": "Cozinha",
+  "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820lr-ms2vj1ddc7wn85",
+  "link": "https://s.shopee.com.br/5fqwRyeRHK"
+ },
+ {
+  "num": 18,
+  "titulo": "Porta-Ovos Dispenser 4 Andares",
+  "preco": "R$ 13,96",
+  "categoria": "Organização",
+  "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820li-mojqsmvf1w5f0e",
+  "link": "https://s.shopee.com.br/9fN5DKTXg6"
+ },
+ {
+  "num": 19,
+  "titulo": "Caixa Organizadora de Geladeira",
+  "preco": "R$ 32,90",
+  "categoria": "Organização",
+  "imagem": "https://down-br.img.susercontent.com/file/br-11134207-81z1k-mejg4d7386wwf4",
+  "link": "https://s.shopee.com.br/2LaUTqzrM6"
+ },
+ {
+  "num": 20,
+  "titulo": "Colmeia Organizadora de Gavetas",
+  "preco": "R$ 19,90",
+  "categoria": "Organização",
+  "imagem": "https://down-br.img.susercontent.com/file/br-11134207-81z1k-mfvhv2o7wtfk77",
+  "link": "https://s.shopee.com.br/5Aufr3tTQP"
  }
 ];
