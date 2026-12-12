@@ -223,5 +223,37 @@ window.PRODUTOS = [
   "categoria": "Moda",
   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820mh-mn0dpt376i2o39",
   "link": "https://s.shopee.com.br/5AuliNJE8J"
+ },
+ {
+  "num": 29,
+  "titulo": "Jogo de Panelas Antiaderente 10 Peças com Tampa de Vidro",
+  "preco": "R$ 175,89",
+  "categoria": "Casa e Cozinha",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mpm9dmjg1mgwf2",
+  "link": "https://s.shopee.com.br/BW6S5g6Wo"
+ },
+ {
+  "num": 30,
+  "titulo": "Faixa de Cabelo Larga Skincare e Academia",
+  "preco": "R$ 10,47",
+  "categoria": "Saúde e Beleza",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mwk98kxj7y8314",
+  "link": "https://s.shopee.com.br/6q30OLGekQ"
+ },
+ {
+  "num": 31,
+  "titulo": "Vestido Curto Tubinho com Argola Tomara Que Caia",
+  "preco": "R$ 45,50",
+  "categoria": "Moda",
+  "imagem": "https://cf.shopee.com.br/file/br-11134211-81z1k-mgpihij445c739",
+  "link": "https://s.shopee.com.br/9fNBlY9vSf"
+ },
+ {
+  "num": 32,
+  "titulo": "Mini Robô Aspirador de Pó Automático",
+  "preco": "R$ 39,99",
+  "categoria": "Eletrônicos e Tecnologia",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lxv4xwxj3rte78",
+  "link": "https://s.shopee.com.br/2Vu1ENbYLe"
  }
 ];
