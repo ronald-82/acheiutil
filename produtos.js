@@ -255,5 +255,37 @@ window.PRODUTOS = [
   "categoria": "Eletrônicos e Tecnologia",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lxv4xwxj3rte78",
   "link": "https://s.shopee.com.br/2Vu1ENbYLe"
+ },
+ {
+  "num": 33,
+  "titulo": "Jogo de Panelas Antiaderente 17 Peças Cabo Removível",
+  "preco": "R$ 369,99",
+  "categoria": "Casa e Cozinha",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mifn53kmgr9i55",
+  "link": "https://s.shopee.com.br/4LLfRqQSOO"
+ },
+ {
+  "num": 34,
+  "titulo": "Top Fitness Nadador Alça Fina Cinza Mescla",
+  "preco": "R$ 22,90",
+  "categoria": "Saúde e Beleza",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkbdro74njsz1e",
+  "link": "https://s.shopee.com.br/8KroCzpoeF"
+ },
+ {
+  "num": 35,
+  "titulo": "Vestido Curto Frente Única com Argola e Strass",
+  "preco": "R$ 64,00",
+  "categoria": "Moda",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mt08n4m4lm9ycb",
+  "link": "https://s.shopee.com.br/3VmYRpoXz6"
+ },
+ {
+  "num": 36,
+  "titulo": "Robô Aspirador 3 em 1 Varre e Aspira",
+  "preco": "R$ 44,68",
+  "categoria": "Eletrônicos e Tecnologia",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7repe-m1stbeleifr843",
+  "link": "https://s.shopee.com.br/6AnJcRPnzo"
  }
 ];
