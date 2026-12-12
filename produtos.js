@@ -167,5 +167,29 @@ window.PRODUTOS = [
   "categoria": "Cozinha",
   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820lr-mq1xsxrb6mtd69",
   "link": "https://s.shopee.com.br/8fUd3Fv5ER"
+ },
+ {
+  "num": 22,
+  "titulo": "Jogo de Panelas Cerâmica Marmorizado Creme 4 Peças",
+  "preco": "R$ 269,90",
+  "categoria": "Cozinha",
+  "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820lq-mnr8ewhbm29t90",
+  "link": "https://s.shopee.com.br/30qGLsflpG"
+ },
+ {
+  "num": 23,
+  "titulo": "Cadeira de Praia Mochila Dobrável Reclinável",
+  "preco": "R$ 379,05",
+  "categoria": "Utilidades",
+  "imagem": "https://down-br.img.susercontent.com/file/br-11134207-81z1k-mi7npjt5f8xtce",
+  "link": "https://s.shopee.com.br/60TrvPU5CV"
+ },
+ {
+  "num": 24,
+  "titulo": "Robô Aspirador de Pó Automático 3 em 1",
+  "preco": "R$ 42,69",
+  "categoria": "Limpeza",
+  "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m2wi3azb4nid1e",
+  "link": "https://s.shopee.com.br/AAJQt4nHVG"
  }
 ];
