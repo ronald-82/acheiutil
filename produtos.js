@@ -191,5 +191,13 @@ window.PRODUTOS = [
   "categoria": "Limpeza",
   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m2wi3azb4nid1e",
   "link": "https://s.shopee.com.br/AAJQt4nHVG"
+ },
+ {
+  "num": 25,
+  "titulo": "Pipoqueira Elétrica Ar Quente Sem Óleo",
+  "preco": "R$ 69,89",
+  "categoria": "Cozinha",
+  "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-7rd5v-luz7g0s3pj96b9",
+  "link": "https://s.shopee.com.br/7KzFYkw9if"
  }
 ];
