@@ -199,5 +199,29 @@ window.PRODUTOS = [
   "categoria": "Cozinha",
   "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-7rd5v-luz7g0s3pj96b9",
   "link": "https://s.shopee.com.br/7KzFYkw9if"
+ },
+ {
+  "num": 26,
+  "titulo": "Sapato Infantil Molekinho Calce Fácil",
+  "preco": "R$ 80,00",
+  "categoria": "Moda",
+  "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820le-mqz36ujg1z4719",
+  "link": "https://s.shopee.com.br/8AYNHt3PFw"
+ },
+ {
+  "num": 27,
+  "titulo": "Tênis Infantil Menina Escolar Leve",
+  "preco": "R$ 49,90",
+  "categoria": "Moda",
+  "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-mcjkr7h0xmia1e",
+  "link": "https://s.shopee.com.br/9AQuTj4PZK"
+ },
+ {
+  "num": 28,
+  "titulo": "Tênis Olympikus Citrus 2 Feminino",
+  "preco": "R$ 199,99",
+  "categoria": "Moda",
+  "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820mh-mn0dpt376i2o39",
+  "link": "https://s.shopee.com.br/5AuliNJE8J"
  }
 ];
