@@ -159,5 +159,13 @@ window.PRODUTOS = [
   "categoria": "Organização",
   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-81z1k-mfvhv2o7wtfk77",
   "link": "https://s.shopee.com.br/5Aufr3tTQP"
+ },
+ {
+  "num": 21,
+  "titulo": "Suporte para Torneira Porta Esponja",
+  "preco": "R$ 19,90",
+  "categoria": "Cozinha",
+  "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820lr-mq1xsxrb6mtd69",
+  "link": "https://s.shopee.com.br/8fUd3Fv5ER"
  }
 ];
