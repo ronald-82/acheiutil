@@ -287,5 +287,29 @@ window.PRODUTOS = [
   "categoria": "Eletrônicos e Tecnologia",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7repe-m1stbeleifr843",
   "link": "https://s.shopee.com.br/6AnJcRPnzo"
+ },
+ {
+  "num": 37,
+  "titulo": "Tênis Feminino Vizzano Chunky Solado Alto Caramelo",
+  "preco": "R$ 189,99",
+  "categoria": "Moda",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mr1rs8gjmx3ac6",
+  "link": "https://s.shopee.com.br/7Afs0gO04e"
+ },
+ {
+  "num": 38,
+  "titulo": "Tênis Feminino Vizzano Recortes Retrô Branco e Cinza",
+  "preco": "R$ 159,90",
+  "categoria": "Moda",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81zti-mky9j7w7z0g050",
+  "link": "https://s.shopee.com.br/2LacFngOtJ"
+ },
+ {
+  "num": 39,
+  "titulo": "Chinelo Havaianas Top Original",
+  "preco": "R$ 59,99",
+  "categoria": "Moda",
+  "imagem": "https://cf.shopee.com.br/file/br-11134201-820lh-mw8m6tx2r3eq79",
+  "link": "https://s.shopee.com.br/9AQwOMKiYn"
  }
 ];
