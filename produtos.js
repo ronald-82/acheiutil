@@ -258,19 +258,19 @@ window.PRODUTOS = [
  },
  {
   "num": 33,
-  "titulo": "Jogo de Panelas Antiaderente 17 Peças Cabo Removível",
-  "preco": "R$ 369,99",
+  "titulo": "Jogo de Panelas Cerâmica Bege Cabo Removível 7 Peças",
+  "preco": "R$ 239,99",
   "categoria": "Casa e Cozinha",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mifn53kmgr9i55",
-  "link": "https://s.shopee.com.br/4LLfRqQSOO"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mqf6jhc940eb36",
+  "link": "https://s.shopee.com.br/2qWstbTiYP"
  },
  {
   "num": 34,
-  "titulo": "Kit 5 Tops Fitness Nadador Alça Fina Cinza Mescla",
-  "preco": "R$ 56,90",
+  "titulo": "Top Fitness Nadador Alça Fina Cinza Mescla",
+  "preco": "R$ 18,90",
   "categoria": "Saúde e Beleza",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mti66ojs4jk10c",
-  "link": "https://s.shopee.com.br/2BHAta4L3n"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mqz6knbqqxvoa8",
+  "link": "https://s.shopee.com.br/1Li57Aj17s"
  },
  {
   "num": 35,
@@ -282,11 +282,11 @@ window.PRODUTOS = [
  },
  {
   "num": 36,
-  "titulo": "Robô Aspirador 3 em 1 Varre e Aspira",
-  "preco": "R$ 44,68",
+  "titulo": "Pistola Massageadora Inova Elétrica Profissional",
+  "preco": "R$ 61,15",
   "categoria": "Eletrônicos e Tecnologia",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7repe-m1stbeleifr843",
-  "link": "https://s.shopee.com.br/6AnJcRPnzo"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mboqq6c5fvzbce",
+  "link": "https://s.shopee.com.br/2Vu2UkAIuZ"
  },
  {
   "num": 37,
