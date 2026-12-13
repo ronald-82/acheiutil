@@ -311,5 +311,37 @@ window.PRODUTOS = [
   "categoria": "Moda",
   "imagem": "https://cf.shopee.com.br/file/br-11134201-820lh-mw8m6tx2r3eq79",
   "link": "https://s.shopee.com.br/9AQwOMKiYn"
+ },
+ {
+  "num": 40,
+  "titulo": "Carrinho Dobrável Multifunções para Praia e Camping",
+  "preco": "R$ 299,90",
+  "categoria": "Casa e Cozinha",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-moqtmyw98r2df5",
+  "link": "https://s.shopee.com.br/W8y5CLBu5"
+ },
+ {
+  "num": 41,
+  "titulo": "Kit 5 Tops Fitness Nadador Alça Fina Marsala",
+  "preco": "R$ 56,90",
+  "categoria": "Saúde e Beleza",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mti66ojs4jk10c",
+  "link": "https://s.shopee.com.br/2BHAta4L3n"
+ },
+ {
+  "num": 42,
+  "titulo": "Conjunto Cropped e Short de Linho Marrom Premium",
+  "preco": "R$ 259,90",
+  "categoria": "Moda",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-823oc-mp9mvyuswq31df",
+  "link": "https://s.shopee.com.br/2qWsryvO15"
+ },
+ {
+  "num": 43,
+  "titulo": "Pistola Massageadora Muscular Elétrica Portátil",
+  "preco": "R$ 31,98",
+  "categoria": "Eletrônicos e Tecnologia",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82588-mujbq3ujsc9113",
+  "link": "https://s.shopee.com.br/AKctnpE1F6"
  }
 ];
