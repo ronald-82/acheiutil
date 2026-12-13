@@ -266,11 +266,11 @@ window.PRODUTOS = [
  },
  {
   "num": 34,
-  "titulo": "Top Fitness Nadador Alça Fina Cinza Mescla",
-  "preco": "R$ 22,90",
+  "titulo": "Kit 5 Tops Fitness Nadador Alça Fina Cinza Mescla",
+  "preco": "R$ 56,90",
   "categoria": "Saúde e Beleza",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkbdro74njsz1e",
-  "link": "https://s.shopee.com.br/8KroCzpoeF"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mti66ojs4jk10c",
+  "link": "https://s.shopee.com.br/2BHAta4L3n"
  },
  {
   "num": 35,
