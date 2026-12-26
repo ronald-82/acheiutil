@@ -343,5 +343,13 @@ window.PRODUTOS = [
   "categoria": "Eletrônicos e Tecnologia",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82588-mujbq3ujsc9113",
   "link": "https://s.shopee.com.br/AKctnpE1F6"
+ },
+ {
+  "num": 47,
+  "titulo": "Ventilador de Teto com Luminária LED (Bocal E27)",
+  "preco": "a partir de R$ 89,99",
+  "categoria": "Eletrônicos e Tecnologia",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhqkzkrt4w03ba",
+  "link": "https://s.shopee.com.br/8Ks96ClrMc"
  }
 ];
