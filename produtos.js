@@ -351,5 +351,53 @@ window.PRODUTOS = [
   "categoria": "Eletrônicos e Tecnologia",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhqkzkrt4w03ba",
   "link": "https://s.shopee.com.br/8Ks96ClrMc"
+ },
+ {
+  "num": 48,
+  "titulo": "Mini Ventilador com Umidificador e LED",
+  "preco": "a partir de R$ 21,49",
+  "categoria": "Eletrônicos e Tecnologia",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mu43we9da41s82",
+  "link": "https://s.shopee.com.br/6VQbMxhTrj"
+ },
+ {
+  "num": 49,
+  "titulo": "Aquecedor Elétrico de Xícara",
+  "preco": "a partir de R$ 92,82",
+  "categoria": "Cozinha",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ma3jqglyq989a3",
+  "link": "https://s.shopee.com.br/7KziMUn2SP"
+ },
+ {
+  "num": 50,
+  "titulo": "Toalha de Banho Pet Superabsorvente",
+  "preco": "a partir de R$ 21,90",
+  "categoria": "Utilidades",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-824gl-meq901xist1ife",
+  "link": "https://s.shopee.com.br/8KsFYKndD9"
+ },
+ {
+  "num": 51,
+  "titulo": "Manta para Sofá Gigante 300x180",
+  "preco": "a partir de R$ 49,99",
+  "categoria": "Casa e Cozinha",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mus5b54oioe9e0",
+  "link": "https://s.shopee.com.br/50bnaD4NSB"
+ },
+ {
+  "num": 52,
+  "titulo": "Toalha de Mesa Oxford 4 a 10 Lugares",
+  "preco": "a partir de R$ 20,90",
+  "categoria": "Casa e Cozinha",
+  "imagem": "https://cf.shopee.com.br/file/br-11134201-820m0-mv98rkay34leed",
+  "link": "https://s.shopee.com.br/1gLLc5LSzf"
+ },
+ {
+  "num": 53,
+  "titulo": "Piscina Inflável Infantil Redonda",
+  "preco": "R$ 57,80",
+  "categoria": "Utilidades",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-miu4x5e7idj5af",
+  "link": "https://s.shopee.com.br/8AYpM21bRF"
  }
 ];
