@@ -35,7 +35,7 @@ window.PRODUTOS = [
  {
   "num": 5,
   "titulo": "Balança Digital de Cozinha 10kg",
-  "preco": "R$ 21,83",
+  "preco": "a partir de R$ 21,83",
   "categoria": "Cozinha",
   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-lw2yjxh4f6hea9",
   "link": "https://s.shopee.com.br/AKckluJ8tn"
@@ -99,7 +99,7 @@ window.PRODUTOS = [
  {
   "num": 13,
   "titulo": "Suporte de Shampoo sem Furar",
-  "preco": "R$ 14,27",
+  "preco": "a partir de R$ 15,80",
   "categoria": "Organização",
   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820lv-mrxudl0bhlvoe7",
   "link": "https://s.shopee.com.br/5qAMer7ayn"
@@ -107,7 +107,7 @@ window.PRODUTOS = [
  {
   "num": 14,
   "titulo": "Porta-Frios Duplo para Geladeira",
-  "preco": "R$ 17,53",
+  "preco": "R$ 17,71",
   "categoria": "Organização",
   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820l9-ml6ctmoc7ojo37",
   "link": "https://s.shopee.com.br/LpQ6Al8B0"
@@ -123,7 +123,7 @@ window.PRODUTOS = [
  {
   "num": 16,
   "titulo": "Porta-Temperos Giratório 9 Potes",
-  "preco": "R$ 34,49",
+  "preco": "R$ 44,49",
   "categoria": "Cozinha",
   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820lz-mudw8wp8b6yqe8",
   "link": "https://s.shopee.com.br/40iiSugNrc"
@@ -139,7 +139,7 @@ window.PRODUTOS = [
  {
   "num": 18,
   "titulo": "Porta-Ovos Dispenser 4 Andares",
-  "preco": "R$ 13,96",
+  "preco": "a partir de R$ 16,98",
   "categoria": "Organização",
   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820li-mojqsmvf1w5f0e",
   "link": "https://s.shopee.com.br/9fN5DKTXg6"
@@ -155,7 +155,7 @@ window.PRODUTOS = [
  {
   "num": 20,
   "titulo": "Colmeia Organizadora de Gavetas",
-  "preco": "R$ 19,90",
+  "preco": "a partir de R$ 24,89",
   "categoria": "Organização",
   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-81z1k-mfvhv2o7wtfk77",
   "link": "https://s.shopee.com.br/5Aufr3tTQP"
