@@ -399,5 +399,29 @@ window.PRODUTOS = [
   "categoria": "Utilidades",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-miu4x5e7idj5af",
   "link": "https://s.shopee.com.br/8AYpM21bRF"
+ },
+ {
+  "num": 54,
+  "titulo": "Piscina Retangular 3000 Litros 277x255x58cm Mor",
+  "preco": "R$ 699,00",
+  "categoria": "Casa e Cozinha",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2020gp88eece8",
+  "link": "https://s.shopee.com.br/4B2hzmvIro"
+ },
+ {
+  "num": 55,
+  "titulo": "Piscina Estrutural Armação Retangular Infantil 1000L Mor",
+  "preco": "a partir de R$ 159,90",
+  "categoria": "Casa e Cozinha",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b1-mfu5jzg52ccs03",
+  "link": "https://s.shopee.com.br/6AnmNSrg1A"
+ },
+ {
+  "num": 56,
+  "titulo": "Travessa Refratário de Vidro Com Tampa 1,5L",
+  "preco": "a partir de R$ 47,99",
+  "categoria": "Cozinha",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-ml7dyi4dx81wce",
+  "link": "https://s.shopee.com.br/1D928Nx3P"
  }
 ];
